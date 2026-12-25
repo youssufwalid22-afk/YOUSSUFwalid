@@ -1,3 +1,8 @@
 User-agent: *
 Allow: /
+# Kept copies of the previous version of the site
+Disallow: /old/
+Disallow: /old-en.html
+Disallow: /old-ar.html
+
 Sitemap: https://youssufwalid.site/sitemap.xml
